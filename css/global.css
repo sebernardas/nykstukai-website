@@ -86,3 +86,65 @@
 body {
   margin: 0;
 }
+
+header {
+  background-color: #014e56;
+  color: #ffffff;
+}
+
+.nav-bar {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 73px 24px 0;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  box-sizing: border-box;
+}
+
+.nav-bar > a:first-child {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.nav-bar nav {
+  display: flex;
+  gap: 40px;
+}
+
+.nav-bar nav a {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-bar nav a:hover {
+  color: #f67e7e;
+}
+
+.nav-bar > a:last-child {
+  margin-left: auto;
+  padding: 9px 32px 11px;
+  border: 2px solid #ffffff;
+  border-radius: 24px;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-bar > a:last-child:hover {
+  background-color: #ffffff;
+  color: #002529;
+}
+
+@media (max-width: 768px) {
+  .nav-bar {
+    padding: 64px 40px 0;
+    gap: 48px;
+  }
+}
