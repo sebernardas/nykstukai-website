@@ -11,17 +11,25 @@
   <link href="https://fonts.googleapis.com/css2?family=Livvic:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/global.css" />
   <title>HTML structure for home page</title>
 </head>
 
 <body>
-  <header>
-    <a href="index.html">MyTeam</a>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
+  <header class="header">
+  <div class="container header-container">
+    <a href="index.html" class="logo" aria-label="myteam home">
+      <img src="assets/images/myteam.png" alt="myteam" width="160" height="40" />
+    </a>
+    <nav aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">home</a></li>
+        <li><a href="pages/about.html" class="nav-link">about</a></li>
+      </ul>
     </nav>
-    <a href="contact.html">Contact Us</a>
+    <a href="pages/contact.html" class="a-contact-us">contact us</a>
+  </div>
+</header>
     <section class="hero">
       <div class="hero__container">
         <h1 class="hero__title">
